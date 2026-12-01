@@ -9,7 +9,7 @@
     "check": "biome check"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "turbo": "^2.11.13"
   },
   "workspaces": {
@@ -18,10 +18,10 @@
       "packages/*"
     ],
     "catalog": {
-      "@types/bun": "^1.4.4",
+      "@types/bun": "^1.4.5",
       "bunup": "^0.16.32",
       "typescript": "^5.9.3",
-      "vitest": "^5.1.1"
+      "vitest": "^5.1.2"
     }
   },
   "packageManager": "bun@1.4.2"
